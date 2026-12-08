@@ -35,7 +35,11 @@ Nomes usados abaixo:
    - Antes de gravar, avise em uma linha que o Claude vai pedir permissão para gravar na pasta de skills dele, e que é para aprovar.
    - O `plugin-brain.zip` tem uma pasta `brain/` na raiz, com `.claude-plugin/plugin.json` e `skills/` dentro. Descompacte numa pasta temporária e leia o campo `version` do `plugin.json` que veio no zip.
    - Se `~/.claude/skills/brain/` **não existe**: crie `~/.claude/skills/` se faltar e copie a pasta `brain` da temporária para lá.
-   - Se **existe e tem** `.claude-plugin/plugin.json`: compare o `version` dele com o do zip. Igual: não mexa e diga que os comandos já estavam instalados. Diferente: copie os arquivos da temporária por cima dos antigos, nos mesmos caminhos. Não renomeie nem deixe cópia da pasta antiga dentro de `~/.claude/skills/`, porque o Claude carregaria as duas.
+   - Se **existe e tem** `.claude-plugin/plugin.json`: leia o `version` dele e compare com o do zip número por número, da esquerda para a direita (maior.menor.correção), nunca como texto. Exemplo: `0.10.0` é maior que `0.9.0` e que `0.2.0`. São três casos e um aviso:
+     - **Igual:** não mexa e diga que os comandos já estavam instalados.
+     - **A instalada é menor que a do zip:** é uma atualização. Copie os arquivos da temporária por cima dos antigos, nos mesmos caminhos. Não renomeie nem deixe cópia da pasta antiga dentro de `~/.claude/skills/`, porque o Claude carregaria as duas.
+     - **A instalada é maior que a do zip:** não mexa em nenhum arquivo da pasta. Diga à pessoa, em uma frase simples, que os comandos dela já estão numa versão mais nova que a deste instalador e que ficaram como estavam. Não é falha.
+     - Se não der para ler o `version` do plugin instalado (campo faltando ou ilegível): trate como instalação antiga danificada, copie por cima como na atualização e diga isso.
    - Se **existe e não tem** `.claude-plugin/plugin.json`: é outra coisa com o mesmo nome. Não mexa, diga isso e trate os comandos como "ficou faltando".
    - Remova a pasta temporária. No Mac e Linux, rode `chmod +x` nos `.sh` dentro de `~/.claude/skills/brain/`.
    - Confira, sem pular. Devem existir em `~/.claude/skills/brain/`: `.claude-plugin/plugin.json`, `skills/mapear/coletar.sh` e um `SKILL.md` em cada uma de `skills/atualizar/`, `skills/comecar/`, `skills/faxina/`, `skills/guardar/`, `skills/importar/`, `skills/mapear/`. Se faltar algum, diga qual e não diga que deu certo.
@@ -73,7 +77,7 @@ Nomes usados abaixo:
 
 9. **Aviso final**, curto, em linguagem simples:
    - o caminho completo onde o cérebro está;
-   - os comandos: instalados agora, atualizados (de qual versão para qual), já estavam instalados, ou ficou faltando. Em uma frase: eles valem em qualquer pasta e começam com `/brain:`;
+   - os comandos: instalados agora, atualizados (de qual versão para qual), já estavam instalados, já estavam numa versão mais nova e ficaram como estavam (diga as duas versões), ou ficou faltando. Em uma frase: eles valem em qualquer pasta e começam com `/brain:`;
    - se o cérebro ficou ligado às instruções do Claude (ligou agora, já estava ligado, ou ficou faltando), e em uma frase o que isso muda: o Claude passa a consultar o cérebro em qualquer pasta;
    - **se foi instalação nova:** em 3 ou 4 linhas, o que há dentro (contexto, memória, conhecimento), sem listar todos os arquivos. Depois o próximo passo, com estas palavras: "Agora abra uma sessão NOVA na aba Code, escolha Local e a pasta workspace/brain. Nela, digite /brain:comecar." E em uma frase o porquê: os comandos só aparecem em conversa aberta depois da instalação, e é na pasta do cérebro que o Claude já abre com as regras dele carregadas;
    - **se a pessoa já tinha o cérebro:** diga que nada do que ela preencheu foi alterado. Se houve migração (regra 7), diga em duas linhas que os comandos antigos saíram de dentro do cérebro e foram guardados em `_memoria/arquivo/` (dê o nome da pasta) e que os nomes mudaram: `/atualizar` agora é `/brain:atualizar`, e o mesmo para os outros cinco. Depois o próximo passo, com estas palavras: "Agora abra uma conversa NOVA na aba Code e digite /brain para ver os seis comandos."

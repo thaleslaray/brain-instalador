@@ -2,6 +2,14 @@
 
 A mudança mais nova fica em cima. Cada entrada traz a data, a versão do plugin e, primeiro, o que muda para o aluno.
 
+## 08/12/2026 · instalador
+
+### O que muda para o aluno
+- O `/instalar-brain` passa a comparar a versão do plugin por número (maior.menor.correção) e nunca rebaixa. Se os comandos instalados já são de uma versão mais nova que a do instalador, ele não mexe e avisa. Antes, qualquer versão diferente era copiada por cima.
+
+### Por dentro
+- Só o `SKILL.md` do instalador mudou (regras 6 e 9). O plugin continua 0.2.0.
+
 ## 08/12/2026 · plugin 0.2.0
 
 ### O que muda para o aluno
