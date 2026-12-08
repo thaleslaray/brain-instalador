@@ -10,6 +10,7 @@ O brain que o Thales usa e que vai para os alunos. Aqui se desenvolve; o uso do 
 | `modelo/` | A pasta de cérebro vazia que o aluno recebe (`brain/`), sem os comandos, e o `brain.zip` dela. | a skill de instalação |
 | `instalador/` | A skill `instalar-brain` (fonte em `instalar-brain/`, pacote em `instalar-brain.skill`). Leva dois zips em `assets/` (`brain.zip`, o cérebro, e `plugin-brain.zip`, os comandos) e instala o plugin em `~/.claude/skills/brain/` do aluno. | o aluno, pelo guia |
 | `arquivo/` | O que saiu do produto, guardado em vez de apagado. | ninguém |
+| `inspiracoes/` | Sistemas de terceiros guardados para estudo (RatosOS, WorkOS). Não entram no produto nem vão para o GitHub; só o `LEIAME.md` é versionado. | quem desenvolve |
 
 O `CHANGELOG.md` guarda o histórico de mudanças: toda mudança que chega ao aluno (plugin, modelo ou instalador) ganha uma entrada lá, a mais nova em cima.
 

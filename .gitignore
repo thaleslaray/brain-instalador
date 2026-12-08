@@ -1,2 +1,5 @@
 .DS_Store
 .env*
+
+# Material de terceiros, só para estudo: fica nesta máquina, não vai para o GitHub.
+inspiracoes/*/
