@@ -11,6 +11,8 @@ O brain que o Thales usa e que vai para os alunos. Aqui se desenvolve; o uso do 
 | `instalador/` | A skill `instalar-brain` (fonte em `instalar-brain/`, pacote em `instalar-brain.skill`). Leva dois zips em `assets/` (`brain.zip`, o cérebro, e `plugin-brain.zip`, os comandos) e instala o plugin em `~/.claude/skills/brain/` do aluno. | o aluno, pelo guia |
 | `arquivo/` | O que saiu do produto, guardado em vez de apagado. | ninguém |
 
+O `CHANGELOG.md` guarda o histórico de mudanças: toda mudança que chega ao aluno (plugin, modelo ou instalador) ganha uma entrada lá, a mais nova em cima.
+
 ## Regras
 1. Conversa sobre melhorar o brain acontece em sessão aberta NESTA pasta, não em `~/workspace/brain/`.
 2. Teste roda em cópia (`~/simulacoes-brain/` ou pasta temporária), nunca no cérebro de verdade.
@@ -18,7 +20,7 @@ O brain que o Thales usa e que vai para os alunos. Aqui se desenvolve; o uso do 
 4. O guia das aulas fica em `~/Projetos/imersao/implementacaoguiada/guia/`. Ele serve cópias de `modelo/brain.zip`, de `instalador/instalar-brain.skill` e de `instalador/instalar-brain/assets/plugin-brain.zip` em `guia/public/assets/`.
 
 ## Como lançar o plugin
-1. Mexa em `plugin/`, suba a versão em `plugin/.claude-plugin/plugin.json` e faça o commit.
+1. Mexa em `plugin/`, suba a versão em `plugin/.claude-plugin/plugin.json`, anote a mudança no `CHANGELOG.md` e faça o commit.
 2. Rode `./lancar.sh`.
 3. Rode `./empacotar.sh`, para o aluno receber a versão nova.
 4. Feche e abra o Claude.
