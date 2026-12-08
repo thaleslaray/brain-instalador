@@ -1,0 +1,12 @@
+# Arquivos de SISTEMA: o kit é dono deles. Um caminho ou padrão (estilo shell) por linha.
+# Todo o resto do modelo é SEMENTE: o aluno preenche e a atualização nunca altera.
+.claude/hooks/despedida.sh
+.claude/settings.json
+.gitignore
+AGENTS.md
+CLAUDE.md
+README.md
+contrato-robo.md
+modelos/*.md
+LEIAME.md
+*/LEIAME.md

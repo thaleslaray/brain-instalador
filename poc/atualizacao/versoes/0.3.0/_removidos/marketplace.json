@@ -1,0 +1,1 @@
+{ "name": "brain-local", "owner": { "name": "local" }, "plugins": [ { "name": "brain", "source": "./", "description": "Os seis comandos do cérebro." } ] }

@@ -1,0 +1,10 @@
+# Fechado por padrão: só entra no histórico o que está liberado abaixo.
+*
+!*/
+!*.md
+!.gitignore
+# Mesmo sendo texto, nunca:
+fontes/privado/
+!.claude/settings.json
+!.claude/hooks/*.sh
+!.claude/skills/*/*.sh
