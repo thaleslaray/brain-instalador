@@ -42,7 +42,7 @@ Nomes usados abaixo:
    - Nunca ponha os comandos dentro do destino (a pasta do cérebro) e nunca rode `claude plugin install`: não é preciso.
    - **Conferência extra, só se der.** Se a variável de ambiente `CLAUDE_CODE_EXECPATH` existir, rode `"$CLAUDE_CODE_EXECPATH" plugin list` (no PowerShell, `& $env:CLAUDE_CODE_EXECPATH plugin list`) e procure a linha `brain@skills-dir`:
      - aparece como carregado (`loaded`): está certo;
-     - a variável não existe, ou o comando dá erro: ignore, isso não é falha e não precisa ser dito;
+     - a variável não existe, ou o comando dá erro: pule esta conferência. Isso não é falha: não diga nada sobre ela à pessoa, nem no aviso final;
      - o comando roda e `brain@skills-dir` não aparece: o app pode estar desatualizado. Diga para atualizar o app (no Mac, menu Claude, "Check for Updates"; no Windows, menu Help, "Check for Updates") e abrir uma conversa nova;
      - aparece como não carregado porque já existe outro plugin chamado `brain` instalado: diga que os comandos já vêm desse outro e que está tudo certo.
 
