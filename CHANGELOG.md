@@ -9,6 +9,7 @@ A mudança mais nova fica em cima. Cada entrada traz a data, a versão do plugin
 
 ### Por dentro
 - Só o `SKILL.md` do instalador mudou (regras 6 e 9). O plugin continua 0.2.0.
+- Guia publicado em 08/12/2026 com este instalador e com os textos do plugin 0.2.0.
 
 ## 08/12/2026 · plugin 0.2.0
 

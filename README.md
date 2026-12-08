@@ -47,4 +47,5 @@ Ensaio sem tela, com o Sonnet, em duas "casas" falsas em `~/simulacoes-brain/plu
 - Sem teste: Windows.
 - Sem teste: uma sessão de verdade do app com o plugin em `~/.claude/skills/brain/`. No ensaio os comandos foram carregados com `--plugin-dir` apontando para essa pasta, porque a sessão de teste não trata a casa falsa como pasta de usuário.
 - Sem teste: `/brain:mapear` (usa `${CLAUDE_PLUGIN_DATA}`) e os outros quatro comandos nesse formato de instalação; qual é a versão mínima do app; arrastar a `.skill` nova por cima da antiga no app; a conferência extra com `CLAUDE_CODE_EXECPATH` dentro do app.
-- Depende do sim do dono: publicar o guia (`pnpm run deploy` em `guia/`) e avisar a turma de 07/12 para reinstalar.
+- Guia publicado em 08/12/2026 com o plugin 0.2.0 e o instalador que não rebaixa (`ig.thaleslaray.com.br`). Cada publicação nova segue exigindo o sim do dono.
+- Depende do dono: avisar a turma de 07/12 para reinstalar.
