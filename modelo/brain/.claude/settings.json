@@ -1,0 +1,12 @@
+{
+  "autoMemoryEnabled": false,
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          { "type": "command", "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/despedida.sh" }
+        ]
+      }
+    ]
+  }
+}
