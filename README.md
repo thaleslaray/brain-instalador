@@ -32,5 +32,16 @@ Quem só tem o app Claude Desktop não tem o comando `claude` no terminal. Por i
 ```
 Ele refaz `modelo/brain.zip`, monta `instalador/instalar-brain/assets/plugin-brain.zip` a partir de `lancado/brain` (sem o catálogo), copia o `brain.zip` para os `assets/` e refaz `instalador/instalar-brain.skill`, conferindo o conteúdo no fim. Depois copie `instalar-brain.skill`, `brain.zip` e `plugin-brain.zip` para `guia/public/assets/` e publique o guia, com o sim do dono.
 
+## O que já foi testado (08/12/2026)
+Ensaio sem tela, com o Sonnet, em duas "casas" falsas em `~/simulacoes-brain/plugin-2026-12-08/` (roteiro `rodar.sh`, que trava a gravação fora da pasta de testes). A evidência de cada rodada está lá, nos arquivos `*.resumo.txt` e `*.sha256`.
+- Instalação do zero: `/instalar-brain` criou o cérebro em `workspace/brain`, pôs o plugin 0.2.0 em `.claude/skills/brain/` e criou o `.claude/CLAUDE.md` com a seção `## Brain`.
+- Rodar a instalação pela segunda vez: não alterou nenhum arquivo já existente.
+- Migração de quem instalou em 07/12: as seis skills internas foram para `_memoria/arquivo/skills-internas-2026-12-08/`; só `AGENTS.md`, `README.md` e `despedida.sh` mudaram, e só no nome dos comandos; nada do que a pessoa preencheu foi perdido; o `CLAUDE.md` global dela ficou idêntico.
+- `/brain:atualizar` a partir de uma pasta de fora (`Documents/outra-pasta`), nas duas casas: os seis comandos `brain:` apareceram e a decisão foi gravada só em `workspace/brain/_memoria/` (`decisoes.md` e o diário do dia). A pasta de fora ficou vazia.
+- `claude plugin list` nas duas casas reconhece a pasta como `brain@skills-dir`, versão 0.2.0, carregado.
+
 ## Pendente
-- Sem teste: instalação do plugin pelo app de um aluno e no Windows.
+- Sem teste: Windows.
+- Sem teste: uma sessão de verdade do app com o plugin em `~/.claude/skills/brain/`. No ensaio os comandos foram carregados com `--plugin-dir` apontando para essa pasta, porque a sessão de teste não trata a casa falsa como pasta de usuário.
+- Sem teste: `/brain:mapear` (usa `${CLAUDE_PLUGIN_DATA}`) e os outros quatro comandos nesse formato de instalação; qual é a versão mínima do app; arrastar a `.skill` nova por cima da antiga no app; a conferência extra com `CLAUDE_CODE_EXECPATH` dentro do app.
+- Depende do sim do dono: publicar o guia (`pnpm run deploy` em `guia/`) e avisar a turma de 07/12 para reinstalar.
