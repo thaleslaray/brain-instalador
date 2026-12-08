@@ -1,4 +1,4 @@
-<!-- quem alimenta: o /comecar, a partir de uma página que o dono escolher. Teto: 60 linhas. -->
+<!-- quem alimenta: o /brain:comecar, a partir de uma página que o dono escolher. Teto: 60 linhas. -->
 # Design
 
 Cada valor leva a marca "medido" (tirado do código de uma página de verdade) ou "inferido" (deduzido de um print). Sem página escolhida: "não informado".

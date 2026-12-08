@@ -1,4 +1,4 @@
-<!-- quem alimenta: o dono, ou a IA com o sim dele (/atualizar). Teto: 60 linhas. -->
+<!-- quem alimenta: o dono, ou a IA com o sim dele (/brain:atualizar). Teto: 60 linhas. -->
 # Eu
 
 ## Quem sou

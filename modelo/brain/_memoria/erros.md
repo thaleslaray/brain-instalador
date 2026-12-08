@@ -1,4 +1,4 @@
-<!-- quem alimenta: a IA com o sim do dono (/atualizar). Só cresce. Lido toda vez que a IA abre o cérebro. -->
+<!-- quem alimenta: a IA com o sim do dono (/brain:atualizar). Só cresce. Lido toda vez que a IA abre o cérebro. -->
 # Erros
 
 Erros que custaram caro e não podem se repetir. Só entra o que aconteceu de verdade, não palpite.

@@ -28,6 +28,5 @@ cd instalador && zip -rq instalar-brain-novo.skill instalar-brain -x '*.DS_Store
 Depois copie o pacote para `guia/public/assets/instalar-brain.skill` e publique o guia.
 
 ## Pendente
-- O modelo (`modelo/brain/`) ainda traz as seis skills dentro de `.claude/skills/` e o `mapear` com o defeito que devolve zero mensagens. O plugin já tem a correção.
 - A skill de instalação ainda não instala o plugin.
 - Sem teste: instalação do plugin pelo app de um aluno e no Windows.

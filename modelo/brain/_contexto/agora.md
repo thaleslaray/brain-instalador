@@ -1,4 +1,4 @@
-<!-- quem alimenta: o dono, ou a IA com o sim dele (/atualizar). Teto: 40 linhas. Reescrito, não acumula. -->
+<!-- quem alimenta: o dono, ou a IA com o sim dele (/brain:atualizar). Teto: 40 linhas. Reescrito, não acumula. -->
 # Agora
 
 Atualizado em: (AAAA-MM-DD)

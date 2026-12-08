@@ -1,4 +1,4 @@
-<!-- quem alimenta: o /atualizar (ao criar área, projeto ou conceito importante) e o dono. Só ponteiros, nenhum fato. Teto: 40 linhas. Carregado em toda conversa. -->
+<!-- quem alimenta: o /brain:atualizar (ao criar área, projeto ou conceito importante) e o dono. Só ponteiros, nenhum fato. Teto: 40 linhas. Carregado em toda conversa. -->
 # Índice: o que existe hoje
 
 ## Áreas ativas

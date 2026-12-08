@@ -1,4 +1,4 @@
-<!-- quem alimenta: a IA com o sim do dono (/atualizar). Só cresce: nunca apague nem reescreva uma entrada. -->
+<!-- quem alimenta: a IA com o sim do dono (/brain:atualizar). Só cresce: nunca apague nem reescreva uma entrada. -->
 # Decisões
 
 Mudou de ideia? Entrada nova com "Substitui: <data>" e, na antiga, só troque a Situação para "substituída em <data>".

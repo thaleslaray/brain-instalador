@@ -1,4 +1,4 @@
-<!-- quem alimenta: o /comecar e o dono. Quando ele disser "regra permanente: ...", a IA acrescenta aqui. Teto: 60 linhas. -->
+<!-- quem alimenta: o /brain:comecar e o dono. Quando ele disser "regra permanente: ...", a IA acrescenta aqui. Teto: 60 linhas. -->
 # Regras da marca
 
 O que nunca dizer ou fazer em nome da marca. É diferente de `_contexto/nunca-sem-mim.md`, que guarda as ações que pedem o seu sim.

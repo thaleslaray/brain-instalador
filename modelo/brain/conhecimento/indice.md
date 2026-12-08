@@ -1,4 +1,4 @@
-<!-- quem alimenta: a IA, a cada /guardar. -->
+<!-- quem alimenta: a IA, a cada /brain:guardar. -->
 # Índice do conhecimento
 
 Por onde começar: (ainda vazio)

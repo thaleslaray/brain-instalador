@@ -1,4 +1,4 @@
-<!-- quem alimenta: o /comecar (com as palavras do dono) e o /atualizar com o sim dele. Teto: 60 linhas. -->
+<!-- quem alimenta: o /brain:comecar (com as palavras do dono) e o /brain:atualizar com o sim dele. Teto: 60 linhas. -->
 # Voz
 
 ## Tom
